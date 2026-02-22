@@ -1,0 +1,288 @@
+{
+  "version": "2026-02-22T00:00:00Z",
+  "categories": [
+    {
+      "id": "cat_emergency_police",
+      "name": "緊急・防犯",
+      "icon_name": "local_police",
+      "display_order": 0
+    },
+    {
+      "id": "cat_emergency_fire",
+      "name": "緊急・救急",
+      "icon_name": "emergency",
+      "display_order": 1
+    },
+    {
+      "id": "cat_emergency_sea",
+      "name": "緊急・海",
+      "icon_name": "sailing",
+      "display_order": 2
+    },
+    {
+      "id": "cat_money",
+      "name": "お金・トラブル",
+      "icon_name": "account_balance",
+      "display_order": 3
+    },
+    {
+      "id": "cat_children_edu",
+      "name": "子供・教育",
+      "icon_name": "child_care",
+      "display_order": 4
+    },
+    {
+      "id": "cat_medical",
+      "name": "救急・健康",
+      "icon_name": "medical_services",
+      "display_order": 5
+    },
+    {
+      "id": "cat_children_health",
+      "name": "子供・健康",
+      "icon_name": "child_friendly",
+      "display_order": 6
+    },
+    {
+      "id": "cat_consultation",
+      "name": "相談・防犯",
+      "icon_name": "support_agent",
+      "display_order": 7
+    },
+    {
+      "id": "cat_road",
+      "name": "道路・インフラ",
+      "icon_name": "construction",
+      "display_order": 8
+    },
+    {
+      "id": "cat_women",
+      "name": "相談・女性",
+      "icon_name": "shield",
+      "display_order": 9
+    },
+    {
+      "id": "cat_disaster",
+      "name": "災害・安否",
+      "icon_name": "warning",
+      "display_order": 10
+    },
+    {
+      "id": "cat_mental",
+      "name": "健康・悩み",
+      "icon_name": "psychology",
+      "display_order": 11
+    }
+  ],
+  "contacts": [
+    {
+      "id": "off_001",
+      "name": "警察（事件・事故）",
+      "phone_number": "110",
+      "description": "事件や事故に遭った、または目撃したときの緊急通報窓口です。",
+      "tags": [
+        "事件",
+        "事故",
+        "泥棒",
+        "トラブル",
+        "通報"
+      ],
+      "is_fixed": true,
+      "display_order": 0,
+      "category_ids": [
+        "cat_emergency_police"
+      ]
+    },
+    {
+      "id": "off_002",
+      "name": "消防・救急",
+      "phone_number": "119",
+      "description": "火災の通報や、急病・大怪我で救急車が必要な時の窓口です。",
+      "tags": [
+        "火事",
+        "急病",
+        "怪我",
+        "救急車",
+        "レスキュー"
+      ],
+      "is_fixed": true,
+      "display_order": 1,
+      "category_ids": [
+        "cat_emergency_fire"
+      ]
+    },
+    {
+      "id": "off_003",
+      "name": "海上保安庁",
+      "phone_number": "118",
+      "description": "海での事件・事故、不審船を発見した時の緊急通報番号です。",
+      "tags": [
+        "海の事故",
+        "密漁",
+        "漂流",
+        "海難事故"
+      ],
+      "is_fixed": true,
+      "display_order": 2,
+      "category_ids": [
+        "cat_emergency_sea"
+      ]
+    },
+    {
+      "id": "off_004",
+      "name": "消費者ホットライン",
+      "phone_number": "188",
+      "description": "契約トラブルや悪質商法などの相談窓口。地方公共団体の消費生活センター等に繋がります。",
+      "tags": [
+        "詐欺",
+        "悪徳商法",
+        "契約トラブル",
+        "架空請求",
+        "いやや"
+      ],
+      "is_fixed": true,
+      "display_order": 3,
+      "category_ids": [
+        "cat_money"
+      ]
+    },
+    {
+      "id": "off_005",
+      "name": "児童相談所虐待対応ダイヤル",
+      "phone_number": "189",
+      "description": "虐待の疑いがある子供を見つけた際、お近くの児童相談所に繋がります。",
+      "tags": [
+        "虐待",
+        "ネグレクト",
+        "子育て",
+        "通報",
+        "いちはやく"
+      ],
+      "is_fixed": true,
+      "display_order": 4,
+      "category_ids": [
+        "cat_children_edu"
+      ]
+    },
+    {
+      "id": "off_006",
+      "name": "救急安心センター（救急相談）",
+      "phone_number": "#7119",
+      "description": "救急車を呼ぶべきか迷った際、医師や看護師からアドバイスが受けられます。",
+      "tags": [
+        "救急車迷う",
+        "夜間病院",
+        "急病",
+        "看護師相談"
+      ],
+      "is_fixed": true,
+      "display_order": 5,
+      "category_ids": [
+        "cat_medical"
+      ]
+    },
+    {
+      "id": "off_007",
+      "name": "小児救急電話相談",
+      "phone_number": "#8000",
+      "description": "休日や夜間、子供の症状にどう対処すべきか小児科医や看護師に相談できます。",
+      "tags": [
+        "子供の熱",
+        "夜間救急",
+        "子供の怪我",
+        "育児"
+      ],
+      "is_fixed": true,
+      "display_order": 6,
+      "category_ids": [
+        "cat_children_health"
+      ]
+    },
+    {
+      "id": "off_008",
+      "name": "警察相談専用電話",
+      "phone_number": "#9110",
+      "description": "緊急ではないが、警察に相談したい悩み事やトラブルのための窓口です。",
+      "tags": [
+        "ストーカー",
+        "嫌がらせ",
+        "DV",
+        "近隣トラブル",
+        "相談"
+      ],
+      "is_fixed": true,
+      "display_order": 7,
+      "category_ids": [
+        "cat_consultation"
+      ]
+    },
+    {
+      "id": "off_009",
+      "name": "道路緊急ダイヤル",
+      "phone_number": "#9910",
+      "description": "道路の穴ぼこや落下物、崩落などの異状を発見した際の通報窓口です。",
+      "tags": [
+        "道路の穴",
+        "落下物",
+        "路肩崩壊",
+        "信号故障"
+      ],
+      "is_fixed": true,
+      "display_order": 8,
+      "category_ids": [
+        "cat_road"
+      ]
+    },
+    {
+      "id": "off_010",
+      "name": "性犯罪被害相談電話",
+      "phone_number": "#8103",
+      "description": "性犯罪の被害に関する相談窓口。各都道府県警察の専門担当者に繋がります。",
+      "tags": [
+        "性被害",
+        "痴漢",
+        "暴行",
+        "ハートさん"
+      ],
+      "is_fixed": true,
+      "display_order": 9,
+      "category_ids": [
+        "cat_women"
+      ]
+    },
+    {
+      "id": "off_011",
+      "name": "災害用伝言ダイヤル",
+      "phone_number": "171",
+      "description": "大規模災害発生時に、音声による伝言を残したり再生したりできるサービスです。",
+      "tags": [
+        "地震",
+        "安否確認",
+        "伝言板",
+        "避難"
+      ],
+      "is_fixed": true,
+      "display_order": 10,
+      "category_ids": [
+        "cat_disaster"
+      ]
+    },
+    {
+      "id": "off_012",
+      "name": "こころの健康相談統一ダイヤル",
+      "phone_number": "0570-064-556",
+      "description": "心の健康に関する相談。お住まいの地域の公的な相談機関に繋がります。",
+      "tags": [
+        "メンタルヘルス",
+        "悩み相談",
+        "うつ",
+        "自殺予防"
+      ],
+      "is_fixed": true,
+      "display_order": 11,
+      "category_ids": [
+        "cat_mental"
+      ]
+    }
+  ]
+}
