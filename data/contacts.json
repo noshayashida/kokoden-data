@@ -1,77 +1,53 @@
 {
-  "version": "2026-02-22T00:00:00Z",
+  "version": "2026-02-23T06:18:20.035Z",
   "categories": [
     {
-      "id": "cat_emergency_police",
-      "name": "緊急・防犯",
+      "id": "cat-001",
+      "name": "警察・消防",
       "icon_name": "local_police",
-      "display_order": 0
-    },
-    {
-      "id": "cat_emergency_fire",
-      "name": "緊急・救急",
-      "icon_name": "emergency",
       "display_order": 1
     },
     {
-      "id": "cat_emergency_sea",
-      "name": "緊急・海",
-      "icon_name": "sailing",
+      "id": "cat-002",
+      "name": "医療・救急",
+      "icon_name": "local_hospital",
       "display_order": 2
     },
     {
-      "id": "cat_money",
-      "name": "お金・トラブル",
-      "icon_name": "account_balance",
+      "id": "cat-003",
+      "name": "インフラ・ライフライン",
+      "icon_name": "electrical_services",
       "display_order": 3
     },
     {
-      "id": "cat_children_edu",
-      "name": "子供・教育",
-      "icon_name": "child_care",
+      "id": "cat-004",
+      "name": "お金・消費者トラブル",
+      "icon_name": "account_balance",
       "display_order": 4
     },
     {
-      "id": "cat_medical",
-      "name": "救急・健康",
-      "icon_name": "medical_services",
+      "id": "cat-005",
+      "name": "子ども・家庭",
+      "icon_name": "family_restroom",
       "display_order": 5
     },
     {
-      "id": "cat_children_health",
-      "name": "子供・健康",
-      "icon_name": "child_friendly",
+      "id": "cat-006",
+      "name": "こころ・相談",
+      "icon_name": "psychology",
       "display_order": 6
     },
     {
-      "id": "cat_consultation",
-      "name": "相談・防犯",
-      "icon_name": "support_agent",
+      "id": "cat-007",
+      "name": "災害・防災",
+      "icon_name": "warning",
       "display_order": 7
     },
     {
-      "id": "cat_road",
-      "name": "道路・インフラ",
-      "icon_name": "construction",
+      "id": "cat-008",
+      "name": "その他",
+      "icon_name": "more_horiz",
       "display_order": 8
-    },
-    {
-      "id": "cat_women",
-      "name": "相談・女性",
-      "icon_name": "shield",
-      "display_order": 9
-    },
-    {
-      "id": "cat_disaster",
-      "name": "災害・安否",
-      "icon_name": "warning",
-      "display_order": 10
-    },
-    {
-      "id": "cat_mental",
-      "name": "健康・悩み",
-      "icon_name": "psychology",
-      "display_order": 11
     }
   ],
   "contacts": [
@@ -87,201 +63,776 @@
         "トラブル",
         "通報"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "緊急の場合のみ使用。相談は#9110へ。",
+      "source_url": "https://www.npa.go.jp/",
       "is_fixed": true,
       "display_order": 0,
       "category_ids": [
-        "cat_emergency_police"
+        "cat-001"
       ]
     },
     {
       "id": "off_002",
       "name": "消防・救急",
       "phone_number": "119",
-      "description": "火災の通報や、急病・大怪我で救急車が必要な時の窓口です。",
+      "description": "火災の通報や、急病人・けが人のために救急車を要請する窓口です。",
       "tags": [
         "火事",
         "急病",
-        "怪我",
+        "ケガ",
         "救急車",
-        "レスキュー"
+        "火災"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "場所（住所）を正確に伝えてください。",
+      "source_url": "https://www.fdma.go.jp/",
       "is_fixed": true,
       "display_order": 1,
       "category_ids": [
-        "cat_emergency_fire"
+        "cat-001"
       ]
     },
     {
       "id": "off_003",
-      "name": "海上保安庁",
+      "name": "海上保安庁（海の事件・事故）",
       "phone_number": "118",
-      "description": "海での事件・事故、不審船を発見した時の緊急通報番号です。",
+      "description": "海難事故や海上での事件・不審船などの通報窓口です。",
       "tags": [
-        "海の事故",
-        "密漁",
+        "海",
+        "遭難",
+        "密航",
         "漂流",
-        "海難事故"
+        "転落"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": null,
+      "source_url": "https://www.kaiho.mlit.go.jp/",
       "is_fixed": true,
       "display_order": 2,
       "category_ids": [
-        "cat_emergency_sea"
+        "cat-001"
       ]
     },
     {
       "id": "off_004",
-      "name": "消費者ホットライン",
-      "phone_number": "188",
-      "description": "契約トラブルや悪質商法などの相談窓口。地方公共団体の消費生活センター等に繋がります。",
+      "name": "警察相談専用電話",
+      "phone_number": "#9110",
+      "description": "緊急ではないが警察に相談したい、生活の安全に関する困りごとの窓口です。",
       "tags": [
+        "相談",
+        "嫌がらせ",
+        "ストーカー",
         "詐欺",
-        "悪徳商法",
-        "契約トラブル",
-        "架空請求",
-        "いやや"
+        "悩み"
       ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "08:30",
+        "end": "17:15"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "notes": "各都道府県警察の相談窓口につながります。",
+      "source_url": "https://www.gov-online.go.jp/useful/article/201309/3.html",
       "is_fixed": true,
       "display_order": 3,
       "category_ids": [
-        "cat_money"
+        "cat-001"
       ]
     },
     {
       "id": "off_005",
-      "name": "児童相談所虐待対応ダイヤル",
-      "phone_number": "189",
-      "description": "虐待の疑いがある子供を見つけた際、お近くの児童相談所に繋がります。",
+      "name": "救急安心センター事業（救急相談）",
+      "phone_number": "#7119",
+      "description": "急な病気やケガで、救急車を呼ぶべきか迷った時の専門家相談窓口です。",
       "tags": [
-        "虐待",
-        "ネグレクト",
-        "子育て",
-        "通報",
-        "いちはやく"
+        "救急車",
+        "迷う",
+        "夜間",
+        "体調不良",
+        "受診"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "一部実施していない地域があります。",
+      "source_url": "https://www.fdma.go.jp/mission/think_kyukyu/page9.html",
       "is_fixed": true,
       "display_order": 4,
       "category_ids": [
-        "cat_children_edu"
+        "cat-002"
       ]
     },
     {
       "id": "off_006",
-      "name": "救急安心センター（救急相談）",
-      "phone_number": "#7119",
-      "description": "救急車を呼ぶべきか迷った際、医師や看護師からアドバイスが受けられます。",
+      "name": "子ども医療電話相談",
+      "phone_number": "#8000",
+      "description": "夜間や休日、子供の体調で判断に困った時に小児科医や看護師に相談できます。",
       "tags": [
-        "救急車迷う",
-        "夜間病院",
-        "急病",
-        "看護師相談"
+        "子供",
+        "熱",
+        "嘔吐",
+        "夜間",
+        "育児"
       ],
+      "is_24h": false,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "都道府県によって受付時間が異なります。詳細はリンク先を確認。",
+      "source_url": "https://www.mhlw.go.jp/topics/2006/10/tp1010-3.html",
       "is_fixed": true,
       "display_order": 5,
       "category_ids": [
-        "cat_medical"
+        "cat-002"
       ]
     },
     {
       "id": "off_007",
-      "name": "小児救急電話相談",
-      "phone_number": "#8000",
-      "description": "休日や夜間、子供の症状にどう対処すべきか小児科医や看護師に相談できます。",
+      "name": "中毒情報センター（一般向け）",
+      "phone_number": "072-727-2499",
+      "description": "化学物質、動植物の毒、家庭用品などを誤って口にした際に応急処置を相談できます。",
       "tags": [
-        "子供の熱",
-        "夜間救急",
-        "子供の怪我",
-        "育児"
+        "誤飲",
+        "毒",
+        "洗剤",
+        "タバコ",
+        "薬品"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "365日対応。通話料は利用者負担。",
+      "source_url": "https://www.j-poison-ic.jp/",
       "is_fixed": true,
       "display_order": 6,
       "category_ids": [
-        "cat_children_health"
+        "cat-002"
       ]
     },
     {
       "id": "off_008",
-      "name": "警察相談専用電話",
-      "phone_number": "#9110",
-      "description": "緊急ではないが、警察に相談したい悩み事やトラブルのための窓口です。",
+      "name": "道路緊急ダイヤル",
+      "phone_number": "#9910",
+      "description": "道路の穴ぼこ、落下物、汚れなど道路の異常を発見した際の通報窓口です。",
       "tags": [
-        "ストーカー",
-        "嫌がらせ",
-        "DV",
-        "近隣トラブル",
-        "相談"
+        "道路",
+        "落下物",
+        "穴",
+        "崩落",
+        "故障車"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "高速道路、国道、主要な地方道が対象です。",
+      "source_url": "https://www.mlit.go.jp/road/dia/index.html",
       "is_fixed": true,
       "display_order": 7,
       "category_ids": [
-        "cat_consultation"
+        "cat-003"
       ]
     },
     {
       "id": "off_009",
-      "name": "道路緊急ダイヤル",
-      "phone_number": "#9910",
-      "description": "道路の穴ぼこや落下物、崩落などの異状を発見した際の通報窓口です。",
+      "name": "ガス漏れ通報（都市ガス・地域別）",
+      "phone_number": "03-3453-1111",
+      "description": "ガスの臭いがする、ガス警報器が鳴ったなどの緊急事態を知らせる窓口です。",
       "tags": [
-        "道路の穴",
-        "落下物",
-        "路肩崩壊",
-        "信号故障"
+        "ガス",
+        "臭い",
+        "爆発",
+        "危険",
+        "点検"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "番号は東京ガスの例です。お住まいの地域のガス会社を確認してください。",
+      "source_url": "https://www.tokyo-gas.co.jp/emergency/index.html",
       "is_fixed": true,
       "display_order": 8,
       "category_ids": [
-        "cat_road"
+        "cat-003"
       ]
     },
     {
       "id": "off_010",
-      "name": "性犯罪被害相談電話",
-      "phone_number": "#8103",
-      "description": "性犯罪の被害に関する相談窓口。各都道府県警察の専門担当者に繋がります。",
+      "name": "電気のトラブル・停電相談",
+      "phone_number": "0120-995-007",
+      "description": "停電の発生や電線に物が引っかかっているなどの緊急連絡先です。",
       "tags": [
-        "性被害",
-        "痴漢",
-        "暴行",
-        "ハートさん"
+        "停電",
+        "電線",
+        "故障",
+        "送電",
+        "電気"
       ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "番号は東京電力パワーグリッドの例です。各地域の送配電会社を確認してください。",
+      "source_url": "https://www.tepco.co.jp/pg/user/contact.html",
       "is_fixed": true,
       "display_order": 9,
       "category_ids": [
-        "cat_women"
+        "cat-003"
       ]
     },
     {
       "id": "off_011",
-      "name": "災害用伝言ダイヤル",
-      "phone_number": "171",
-      "description": "大規模災害発生時に、音声による伝言を残したり再生したりできるサービスです。",
+      "name": "消費者ホットライン",
+      "phone_number": "188",
+      "description": "商品やサービスの契約トラブル、悪質商法などの相談ができる窓口です。",
       "tags": [
-        "地震",
-        "安否確認",
-        "伝言板",
-        "避難"
+        "詐欺",
+        "契約",
+        "通販",
+        "トラブル",
+        "勧誘"
       ],
+      "is_24h": false,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "「いやや」と覚えてください。受付時間は窓口により異なります。",
+      "source_url": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/",
       "is_fixed": true,
       "display_order": 10,
       "category_ids": [
-        "cat_disaster"
+        "cat-004"
       ]
     },
     {
       "id": "off_012",
-      "name": "こころの健康相談統一ダイヤル",
-      "phone_number": "0570-064-556",
-      "description": "心の健康に関する相談。お住まいの地域の公的な相談機関に繋がります。",
+      "name": "法テラス（法律相談）",
+      "phone_number": "0570-078-374",
+      "description": "借金、離婚、不当解雇などの法的トラブルの解決に役立つ情報を無料で提供します。",
       "tags": [
-        "メンタルヘルス",
-        "悩み相談",
-        "うつ",
-        "自殺予防"
+        "借金",
+        "離婚",
+        "相続",
+        "裁判",
+        "弁護士"
       ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "09:00",
+        "end": "21:00"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "notes": "土曜日は17:00まで。",
+      "source_url": "https://www.houterasu.or.jp/",
       "is_fixed": true,
       "display_order": 11,
       "category_ids": [
-        "cat_mental"
+        "cat-004"
+      ]
+    },
+    {
+      "id": "off_013",
+      "name": "児童相談所虐待対応ダイヤル",
+      "phone_number": "189",
+      "description": "児童虐待が疑われる、または発見した時に、24時間365日通報・相談できる窓口です。",
+      "tags": [
+        "虐待",
+        "子供",
+        "育児",
+        "近所",
+        "通報"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "「いちはやく」と覚えてください。通話料無料。",
+      "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/jisou/189.html",
+      "is_fixed": true,
+      "display_order": 12,
+      "category_ids": [
+        "cat-005"
+      ]
+    },
+    {
+      "id": "off_014",
+      "name": "DV相談プラス",
+      "phone_number": "0120-279-889",
+      "description": "配偶者やパートナーからの暴力（DV）に関する24時間対応の相談窓口です。",
+      "tags": [
+        "暴力",
+        "夫婦",
+        "パートナー",
+        "逃げたい",
+        "家庭"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "通話料無料。メールやチャット相談もあります。",
+      "source_url": "https://form.cao.go.jp/danjo/opinion-0010.html",
+      "is_fixed": true,
+      "display_order": 13,
+      "category_ids": [
+        "cat-005"
+      ]
+    },
+    {
+      "id": "off_015",
+      "name": "こころの健康相談統一ダイヤル",
+      "phone_number": "0570-064-556",
+      "description": "生きるのがつらい、死にたいと考えてしまうほど悩んでいる時の相談窓口です。",
+      "tags": [
+        "悩み",
+        "死にたい",
+        "鬱",
+        "不安",
+        "メンタル"
+      ],
+      "is_24h": false,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "都道府県・政令指定都市によって受付時間が異なります。",
+      "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/jisatsu/kokoro_dial.html",
+      "is_fixed": true,
+      "display_order": 14,
+      "category_ids": [
+        "cat-006"
+      ]
+    },
+    {
+      "id": "off_016",
+      "name": "性犯罪・性暴力被害者のためのワンストップ支援センター",
+      "phone_number": "#8891",
+      "description": "性犯罪や性暴力の被害に遭った方のための、相談・支援の専門窓口です。",
+      "tags": [
+        "性被害",
+        "性的暴行",
+        "レイプ",
+        "不安",
+        "女性"
+      ],
+      "is_24h": false,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "「はやくワンストップ」と覚えてください。受付時間は地域により異なります。",
+      "source_url": "https://www.gender.go.jp/policy/no_violence/seiboryoku/consult.html",
+      "is_fixed": true,
+      "display_order": 15,
+      "category_ids": [
+        "cat-006"
+      ]
+    },
+    {
+      "id": "off_017",
+      "name": "災害用伝言ダイヤル",
+      "phone_number": "171",
+      "description": "大規模災害時に家族や知人と音声を録音・再生して安否確認ができるサービスです。",
+      "tags": [
+        "地震",
+        "安否",
+        "避難",
+        "災害",
+        "メッセージ"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "災害発生時のみ提供。体験利用日も設定されています。",
+      "source_url": "https://www.ntt-east.co.jp/saigai/voice171/",
+      "is_fixed": true,
+      "display_order": 16,
+      "category_ids": [
+        "cat-007"
+      ]
+    },
+    {
+      "id": "off_018",
+      "name": "気象庁（気象情報）",
+      "phone_number": "177",
+      "description": "現在の天気予報、警報・注意報などの最新情報を音声で確認できる窓口です。",
+      "tags": [
+        "天気予報",
+        "雨",
+        "台風",
+        "警報",
+        "注意報"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "市外局番+177でその地域の予報が聞けます。通話料有料。",
+      "source_url": "https://www.jma.go.jp/",
+      "is_fixed": true,
+      "display_order": 17,
+      "category_ids": [
+        "cat-007"
+      ]
+    },
+    {
+      "id": "off_019",
+      "name": "日本赤十字社（献血・災害救護）",
+      "phone_number": "03-3438-1311",
+      "description": "日本赤十字社の活動やボランティア、寄付に関する総合窓口です。",
+      "tags": [
+        "献血",
+        "寄付",
+        "ボランティア",
+        "赤十字",
+        "救護"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "09:00",
+        "end": "17:30"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "notes": "本社の代表番号です。",
+      "source_url": "https://www.jrc.or.jp/",
+      "is_fixed": true,
+      "display_order": 18,
+      "category_ids": [
+        "cat-008"
+      ]
+    },
+    {
+      "id": "off_020",
+      "name": "みんなの人権110番",
+      "phone_number": "0570-003-110",
+      "description": "差別や虐待、パワーハラスメントなど様々な人権問題に関する相談窓口です。",
+      "tags": [
+        "差別",
+        "虐待",
+        "ハラスメント",
+        "いじめ",
+        "人権"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "08:30",
+        "end": "17:15"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "notes": "法務局の職員や人権擁護委員が対応します。",
+      "source_url": "https://www.moj.go.jp/JINKEN/jinken110.html",
+      "is_fixed": true,
+      "display_order": 19,
+      "category_ids": [
+        "cat-006"
+      ]
+    },
+    {
+      "id": "off_021",
+      "name": "金融サービス利用者相談室",
+      "phone_number": "0570-016811",
+      "description": "金融行政に関する質問や、金融機関とのトラブルに関する相談を受け付ける窓口です。",
+      "tags": [
+        "銀行",
+        "保険",
+        "証券",
+        "金融",
+        "苦情"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "10:00",
+        "end": "17:00"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "notes": "通話料有料。",
+      "source_url": "https://www.fsa.go.jp/soudan/",
+      "is_fixed": true,
+      "display_order": 20,
+      "category_ids": [
+        "cat-004"
+      ]
+    },
+    {
+      "id": "off_022",
+      "name": "労働条件相談ほっとライン",
+      "phone_number": "0120-811-610",
+      "description": "違法な時間外労働や賃金不払残業など、労働条件に関する相談窓口です。",
+      "tags": [
+        "残業",
+        "賃金未払い",
+        "休日",
+        "ブラック企業",
+        "仕事"
+      ],
+      "is_24h": false,
+      "available_hours": [
+        {
+          "start": "17:00",
+          "end": "22:00"
+        },
+        {
+          "start": "09:00",
+          "end": "21:00"
+        }
+      ],
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "notes": "平日は夜間のみ、土日は日中も対応。",
+      "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouzenpan/roudoujouken_hotline/index.html",
+      "is_fixed": true,
+      "display_order": 21,
+      "category_ids": [
+        "cat-008"
+      ]
+    },
+    {
+      "id": "off_023",
+      "name": "水漏れ・水道トラブル（東京都水道局例）",
+      "phone_number": "03-5326-1101",
+      "description": "道路上の水漏れや、水道が出ないなどの緊急事態を知らせる窓口です。",
+      "tags": [
+        "水漏れ",
+        "断水",
+        "水道",
+        "故障",
+        "溢れる"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "番号は東京都の緊急受付センターです。各地域の水道局を確認してください。",
+      "source_url": "https://www.waterworks.metro.tokyo.lg.jp/contact/",
+      "is_fixed": true,
+      "display_order": 22,
+      "category_ids": [
+        "cat-003"
+      ]
+    },
+    {
+      "id": "off_024",
+      "name": "よりそいホットライン",
+      "phone_number": "0120-279-338",
+      "description": "どんな悩みにも寄り添う、多言語対応も可能な総合相談窓口です。",
+      "tags": [
+        "悩み",
+        "DV",
+        "セクシュアルマイノリティ",
+        "生活困窮",
+        "心の病"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "通話料無料。ガイダンスに沿って番号を選択してください。",
+      "source_url": "https://www.since2011.net/yorisoi/",
+      "is_fixed": true,
+      "display_order": 23,
+      "category_ids": [
+        "cat-006"
+      ]
+    },
+    {
+      "id": "off_025",
+      "name": "救急安心電話相談（埼玉県等例）",
+      "phone_number": "#7119",
+      "description": "急な病気やけがの際に、家庭での対処方法や受診の必要性を看護師がアドバイスします。",
+      "tags": [
+        "病気",
+        "怪我",
+        "救急車",
+        "アドバイス",
+        "病院"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "全国展開中の共通短縮番号です。",
+      "source_url": "https://www.pref.saitama.lg.jp/a0703/7119.html",
+      "is_fixed": true,
+      "display_order": 24,
+      "category_ids": [
+        "cat-002"
+      ]
+    },
+    {
+      "id": "off_026",
+      "name": "いのちの電話（フリーダイヤル）",
+      "phone_number": "0120-783-556",
+      "description": "自殺を考えるほど深刻な悩みを抱えている方のための相談窓口です。",
+      "tags": [
+        "死にたい",
+        "自殺",
+        "絶望",
+        "悩み",
+        "孤独"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "毎月10日は午前8時から翌日午前8時まで受付。",
+      "source_url": "https://www.inochinodenwa.org/",
+      "is_fixed": true,
+      "display_order": 25,
+      "category_ids": [
+        "cat-006"
+      ]
+    },
+    {
+      "id": "off_027",
+      "name": "チャイルドライン（18歳までの子供専用）",
+      "phone_number": "0120-99-7777",
+      "description": "18歳までの子供が、誰にも言えない悩みや不安を話せる専用窓口です。",
+      "tags": [
+        "子供",
+        "学校",
+        "いじめ",
+        "親",
+        "話したい"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "16:00",
+        "end": "21:00"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "notes": "通話料無料。ヒミツは守られます。",
+      "source_url": "https://childline.or.jp/",
+      "is_fixed": true,
+      "display_order": 26,
+      "category_ids": [
+        "cat-005"
+      ]
+    },
+    {
+      "id": "off_028",
+      "name": "多重債務・ヤミ金相談",
+      "phone_number": "0570-001-285",
+      "description": "借金返済に困っている方や、違法な貸金業者からの被害に関する相談窓口です。",
+      "tags": [
+        "借金",
+        "ヤミ金",
+        "督促",
+        "返済",
+        "金融"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "notes": "日本貸金業協会の相談窓口です。",
+      "source_url": "https://www.j-fsa.or.jp/personal/contact/",
+      "is_fixed": true,
+      "display_order": 27,
+      "category_ids": [
+        "cat-004"
+      ]
+    },
+    {
+      "id": "off_029",
+      "name": "NHK防災・災害情報",
+      "phone_number": "03-3465-1111",
+      "description": "災害時の放送内容や、公共放送に関する問い合わせ窓口です。",
+      "tags": [
+        "放送",
+        "災害",
+        "安否",
+        "ニュース",
+        "情報"
+      ],
+      "is_24h": false,
+      "available_hours": {
+        "start": "09:00",
+        "end": "20:00"
+      },
+      "available_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "notes": "代表番号です。災害時は放送を優先して視聴してください。",
+      "source_url": "https://www.nhk.or.jp/ask/",
+      "is_fixed": true,
+      "display_order": 28,
+      "category_ids": [
+        "cat-007"
+      ]
+    },
+    {
+      "id": "off_030",
+      "name": "JAF（ロードサービス）",
+      "phone_number": "#8139",
+      "description": "外出先での車の故障、燃料切れ、キー閉じ込めなどの救援依頼窓口です。",
+      "tags": [
+        "車",
+        "故障",
+        "パンク",
+        "バッテリー",
+        "事故"
+      ],
+      "is_24h": true,
+      "available_hours": null,
+      "available_days": null,
+      "notes": "「ハイサンキュー」と覚えてください。会員以外は有料。",
+      "source_url": "https://jaf.or.jp/common/call-road-service",
+      "is_fixed": true,
+      "display_order": 29,
+      "category_ids": [
+        "cat-008"
       ]
     }
   ]
